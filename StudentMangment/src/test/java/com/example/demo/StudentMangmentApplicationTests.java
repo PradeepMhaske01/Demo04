@@ -8,6 +8,9 @@ class StudentMangmentApplicationTests {
 
 	@Test
 	void contextLoads() {
+
+
+		
 	}
 
 }
